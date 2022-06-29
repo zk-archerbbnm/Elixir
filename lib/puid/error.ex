@@ -1,6 +1,6 @@
 # MIT License
 #
-# Copyright (c) 2019 Knoxen
+# Copyright (c) 2019-2022 Knoxen
 #
 # Permission is hereby granted, free of charge, to any person obtaining a copy
 # of this software and associated documentation files (the "Software"), to deal
@@ -22,7 +22,12 @@
 
 defmodule Puid.Error do
   @moduledoc """
-  Errors raised when defining a Puid module with invalid options
+  Raised when defining a Puid module with invalid options
   """
   defexception message: "Puid error"
+
+  @typedoc """
+  `Puid.Error` type
+  """
+  @type t() :: Puid.Error
 end
